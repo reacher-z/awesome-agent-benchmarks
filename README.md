@@ -87,6 +87,12 @@ Save hours of research time—get straight to what matters.
 | CRAB | https://github.com/crab-benchmark | 2024 | Cross-environment benchmark evaluating agents across mobile and desktop devices, using a graph-based evaluation method to handle multiple correct paths and task flexibility. | 120 tasks | Step Success Rate, Efficiency Score | Action Match | Linux, Android |
 | ScreenSpot | https://github.com/niucckevin/SeeClick | 2024 | Vision-based GUI benchmark with pre-trained GUI grounding, assessing agents' ability to interact with GUI elements across mobile, desktop, and web platforms using only screenshots. | 1,200 instructions | Step Success Rate | Action Match | iOS, Android, macOS, Windows, Web |
 
+### 🔍 Deep Research Agent
+
+| Benchmark | Link | Year | Highlight | Data Size | Metric | Measurement | Platform |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Dr. Bench | https://github.com/EVIGBYEN/DrBench | 2025 | Multidimensional evaluation framework for Deep Research Agents covering cross-source retrieval, multi-stage reasoning, information integration, and long-form report generation across 10 broad domains. | 214 tasks (10 domains) | Semantic Quality, Topical Focus, Retrieval Trustworthiness | Composite evaluation with manually constructed reference bundles | Web / Open-Ended Research |
+
 ..............<br>
 
 ## 🤝 How to Contribute
